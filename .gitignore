@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment and local config
+.env
+.env.*
+!.env.example
+.codex
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ML model weights and exports
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.pb
+
+# Training outputs
+runs/
+wandb/
+mlruns/
+
+# Generated datasets and preprocessing outputs
+fix.v4i.coco/
+normalized_dataset/
+preprocessed_dataset/
+resplit_dataset/
+yolo_dataset/
+yolo_datasets/
+
+# Generated reports/previews
+dataset_audit.csv
+preview_*.png
