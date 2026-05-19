@@ -10,8 +10,13 @@ Seluruh eksperimen menggunakan konfigurasi dasar berikut:
 - image size: `416`
 - batch size: `4`
 - device: `cpu`
+- total dataset: `249` image
+- pembagian dataset: `173` train, `37` val, `39` test
 - kelas: `miom` dan `fetal`
+- distribusi kelas: `162` image `miom` dan `87` image `fetal`
 - metrik utama: `Precision`, `Recall`, `mAP50`, dan `mAP50-95`
+
+Seluruh skenario eksperimen menggunakan jumlah dataset yang sama; perbedaannya hanya pada pipeline preprocessing yang diterapkan ke image.
 
 ## Skenario Eksperimen
 
@@ -67,6 +72,28 @@ mAP50-95 terbaik = 0.8645 - 0.8448 = 0.0197
 
 Dengan demikian, pipeline preprocessing penuh meningkatkan performa lokalisasi objek sekitar **1.97 sampai 2.15 poin persentase** dibandingkan YOLOv8 tanpa preprocessing tambahan.
 
+## Gambar Pendukung
+
+Catatan: pada draft awal, `Fig. 3`, `Fig. 5`, dan `Fig. 7` berfungsi sebagai baris caption untuk gambar pada `Fig. 2`, `Fig. 4`, dan `Fig. 6`. Pada dokumen markdown ini, penulisan disederhanakan menjadi satu entri per gambar agar lebih rapi.
+
+### Fig. 2
+
+![Fig. 2. Perbandingan citra ultrasonografi pada tiap tahap preprocessing.](figures/fig2_preprocessing_miom10/fig2_preprocessing_composite.png)
+
+*Fig. 2. Perbandingan citra ultrasonografi pada tiap tahap preprocessing: (a) citra asli, (b) setelah Lee filter, (c) setelah Bilateral filter, (d) setelah Morphological closing.*
+
+### Fig. 4
+
+![Fig. 4. Perbandingan contoh hasil deteksi bounding box fibroid pada citra ultrasonografi.](figures/fig4_detection_baseline_vs_full/fig4_baseline_vs_full_composite.png)
+
+*Fig. 4. Perbandingan contoh hasil deteksi bounding box fibroid pada citra ultrasonografi: (a) skenario baseline dan (b) skenario full.*
+
+### Fig. 6
+
+![Fig. 6. Grafik nilai mAP50-95 terhadap epoch untuk seluruh skenario eksperimen.](figures/fig6_map50_95_all_scenarios/fig6_map50_95_all_scenarios.png)
+
+*Fig. 6. Grafik nilai mAP50-95 terhadap epoch untuk seluruh skenario eksperimen selama proses training.*
+
 ## Kesimpulan
 
 Eksperimen menunjukkan bahwa integrasi `Lee filter`, `bilateral filter`, dan `morphological closing` pada skenario `full` memberikan hasil terbaik untuk deteksi objek pada dataset ini. Meskipun `baseline` sudah memiliki performa tinggi, pipeline `full` tetap menghasilkan peningkatan pada `mAP50-95`, sehingga dapat disimpulkan bahwa kombinasi preprocessing penuh membantu meningkatkan presisi lokalisasi bounding box.
@@ -97,4 +124,3 @@ bilateral_miom_fetal_cpu_100e
 closing_miom_fetal_cpu_100e
 lee_bilateral_miom_fetal_cpu_100e
 ```
-
