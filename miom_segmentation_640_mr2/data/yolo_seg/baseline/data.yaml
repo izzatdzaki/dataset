@@ -1,0 +1,10 @@
+path: /home/aran/dataset/miom_segmentation_640_mr2/data/yolo_seg/baseline
+train: images/train
+val: images/val
+test: images/test
+
+nc: 2
+names: ['miom', 'fetal']
+
+# dataset: miom_fetal_baseline_640_mr2
+# task: instance segmentation

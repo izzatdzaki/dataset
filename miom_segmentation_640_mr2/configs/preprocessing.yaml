@@ -1,0 +1,38 @@
+common:
+  auto_orientation_verified: true
+  output_color_mode: grayscale
+  output_channels: 1
+  resize_on_disk: false
+  geometry_changed: false
+  training_imgsz: 640
+
+scenarios:
+  baseline:
+    grayscale: true
+    clahe: false
+    lee_filter: false
+
+  clahe:
+    grayscale: true
+    clahe:
+      clip_limit: 2.0
+      tile_grid_size: [8, 8]
+    lee_filter: false
+
+  clahe_lee:
+    grayscale: true
+    lee_filter:
+      window_size: 3
+    clahe:
+      clip_limit: 2.0
+      tile_grid_size: [8, 8]
+
+selection:
+  initial_recommendation: clahe
+  compare_with_same_split: true
+  pilot_epochs: 15
+  primary_metrics:
+    - mask_mAP50_95
+    - dice
+    - iou
+    - visual_boundary_quality

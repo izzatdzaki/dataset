@@ -1,0 +1,29 @@
+model: models/pretrained/yolov8n-seg.pt
+imgsz: 640
+mask_ratio: 2
+batch: 2
+epochs: 100
+patience: 25
+device: cpu
+workers: 4
+seed: 42
+
+augmentation:
+  hsv_h: 0.0
+  hsv_s: 0.0
+  hsv_v: 0.20
+  degrees: 5.0
+  translate: 0.05
+  scale: 0.25
+  fliplr: 0.5
+  flipud: 0.0
+  mosaic: 0.3
+  close_mosaic: 10
+
+preprocessing_candidates:
+  - baseline
+  - clahe
+  - clahe_lee
+
+recommended_scenario: clahe
+test_policy: evaluate_once_after_model_selection

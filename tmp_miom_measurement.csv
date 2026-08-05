@@ -1,0 +1,2 @@
+image_name,image_path,class_name,confidence,x1,y1,x2,y2,bbox_width_px,bbox_height_px,area_bbox_px2,area_mask_px2,pixel_spacing_row_mm,pixel_spacing_col_mm,bbox_width_mm,bbox_height_mm,area_bbox_mm2,area_mask_mm2,depth_mode,depth_mm_est,volume_mm3_est,volume_cm3_est,density_g_cm3,mass_g_est,weight_g_est
+miom10_png.rf.283f08e72c5a304573b40835ab293bd5.jpg,/home/aran/dataset/yolo_dataset/images/test/miom10_png.rf.283f08e72c5a304573b40835ab293bd5.jpg,miom,0.971998,80.295,132.818,337.404,288.275,257.109,155.456,39969.232,,,,,,,,none,,,,,,

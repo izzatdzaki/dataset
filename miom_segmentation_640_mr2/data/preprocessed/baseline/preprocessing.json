@@ -1,0 +1,8 @@
+{
+  "scenario": "baseline",
+  "grayscale": true,
+  "clahe_clip": null,
+  "clahe_grid": null,
+  "lee_window": null,
+  "geometry_changed": false
+}
