@@ -56,7 +56,7 @@ def main() -> None:
     if not data_path.exists():
         raise SystemExit(f"data.yaml tidak ditemukan: {data_path.resolve()}")
     run_name = args.name
-    if args.scenario not in run_name:
+    if not run_name.startswith(f"{args.scenario}_"):
         run_name = f"{args.scenario}_{run_name}"
     project_path = Path(args.project).resolve()
 
