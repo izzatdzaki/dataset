@@ -1,4 +1,4 @@
-path: /home/aran/dataset/miom_segmentation_640_mr2/data/yolo_seg/clahe
+path: /home/ortanc_masyita/dataset/miom_segmentation_640_mr2/data/yolo_seg/clahe
 train: images/train
 val: images/val
 test: images/test

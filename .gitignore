@@ -45,7 +45,6 @@ wandb/
 mlruns/
 
 # Generated datasets and preprocessing outputs
-fix.v4i.coco/
 normalized_dataset/
 preprocessed_dataset/
 resplit_dataset/
